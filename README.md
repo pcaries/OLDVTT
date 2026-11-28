@@ -8,6 +8,10 @@ La validation terrain a été réalisée sur un vélo équipé de cet écran. Le
 
 Pour installer l’application, télécharger l’APK signé dans la section [**Releases**](https://github.com/pcaries/OLDVTT/releases/latest) de ce dépôt.
 
+## Manuel / User guide
+
+[Manuel en français](docs/MANUEL-OLDVTT-1.0.md#français) · [English user guide](docs/MANUEL-OLDVTT-1.0.md#english)
+
 ## Feuille de route
 
 ### En cours dans la version de développement
