@@ -12,6 +12,12 @@ Pour installer l’application, télécharger l’APK signé dans la section [**
 
 [Manuel en français](docs/MANUEL-OLDVTT-1.0.md#français) · [English user guide](docs/MANUEL-OLDVTT-1.0.md#english)
 
+## Préversion OLDVTT Dev 1.1 bêta 1
+
+La préversion Android s’installe à côté d’OLDVTT 1.0. Elle propose une nouvelle interface, les cartes régionales hors ligne, l’enregistrement du trajet sur la carte, une bibliothèque de tracés GPX, des repères et le suivi GPX sur le téléphone ou sur le HUD. Le guidage vélo utilise un tracé GPX à un seul segment.
+
+[APK de la préversion](https://github.com/pcaries/OLDVTT/releases/tag/v1.1-beta.1) · [Manuel Dev en français](docs/MANUEL-OLDVTT-1.1-beta.1.md#français) · [Dev user guide in English](docs/MANUEL-OLDVTT-1.1-beta.1.md#english)
+
 ## Feuille de route
 
 ### En cours dans la version de développement
